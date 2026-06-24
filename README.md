@@ -38,8 +38,8 @@ or other resources that are related to Jujutsu.
 * [jjui](https://github.com/idursun/jjui): TUI for jj
 * [Jujutsu Kaizen](https://github.com/keanemind/jjk): jj support for VS Code
 * [lazyjj](https://github.com/Cretezy/lazyjj): TUI for jj
-* [Selvejj](https://plugins.jetbrains.com/plugin/28081-selvejj): jj integration
-  into JetBrains IDEs
+* [Selvejj](https://plugins.jetbrains.com/plugin/28081-selvejj): jj integration into JetBrains IDEs
+* [JayJay](https://github.com/hewigovens/jayjay): native macOS GUI for jj
 
 ## Websites
 
