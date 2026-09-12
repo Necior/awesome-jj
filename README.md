@@ -35,6 +35,7 @@ or other resources that are related to Jujutsu.
 ## Tools
 
 * [gg](https://github.com/gulbanana/gg): GUI for jj
+* [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril): Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops
 * [jjui](https://github.com/idursun/jjui): TUI for jj
 * [Jujutsu Kaizen](https://github.com/keanemind/jjk): jj support for VS Code
 * [lazyjj](https://github.com/Cretezy/lazyjj): TUI for jj
