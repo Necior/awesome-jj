@@ -34,6 +34,7 @@ or other resources that are related to Jujutsu.
 
 ## Tools
 
+* [chyron](https://github.com/claydugo/chyron): Customizable TOML status line for coding agent CLIs with native `.jj` bookmark, workspace, and op-head inspection
 * [gg](https://github.com/gulbanana/gg): GUI for jj
 * [jjui](https://github.com/idursun/jjui): TUI for jj
 * [Jujutsu Kaizen](https://github.com/keanemind/jjk): jj support for VS Code
